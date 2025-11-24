@@ -1,0 +1,5 @@
+{
+  "name": "Tic tac toe frankenstein",
+  "description": "A Matrix-style Tic-Tac-Toe loading screen against a GLaDOS-like AI.",
+  "requestFramePermissions": []
+}
